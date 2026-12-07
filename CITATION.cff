@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article below."
+title: "Code, datasets and results for: Physics-informed identification of electro-thermal parameters in phase change material jacketed lithium-ion cells, benchmarked against the Cramér–Rao limit"
+type: software
+authors:
+  - family-names: Safak
+    given-names: Ibrahim
+    affiliation: "Vocational School of Technical Sciences, Kayseri University, Kayseri, Türkiye"
+  - family-names: Aksoz
+    given-names: Ahmet
+    affiliation: "Department of Electrical and Electronics Engineering, Faculty of Engineering and Design, Kayseri University, Kayseri, Türkiye"
+license: MIT
+keywords:
+  - battery thermal management
+  - phase change material
+  - lithium-ion battery
+  - parameter identification
+  - physics-informed neural network
+  - Cramér–Rao bound
+  - identifiability
+preferred-citation:
+  type: article
+  title: "Physics-informed identification of electro-thermal parameters in phase change material jacketed lithium-ion cells, benchmarked against the Cramér–Rao limit"
+  authors:
+    - family-names: Safak
+      given-names: Ibrahim
+    - family-names: Aksoz
+      given-names: Ahmet
+  journal: "Applied Thermal Engineering"
+  status: in-press
+  notes: "Article reference ATE 134375"

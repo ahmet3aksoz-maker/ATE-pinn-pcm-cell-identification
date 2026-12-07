@@ -1,0 +1,352 @@
+{
+  "n8_D1": {
+    "n_per": 8,
+    "draw": 1,
+    "sample_seed": 1001,
+    "noise_seed": 2001,
+    "csv": "data/campaigns/camp_n8_D1.csv"
+  },
+  "n8_D2": {
+    "n_per": 8,
+    "draw": 2,
+    "sample_seed": 1002,
+    "noise_seed": 2002,
+    "csv": "data/campaigns/camp_n8_D2.csv"
+  },
+  "n8_D3": {
+    "n_per": 8,
+    "draw": 3,
+    "sample_seed": 1003,
+    "noise_seed": 2003,
+    "csv": "data/campaigns/camp_n8_D3.csv"
+  },
+  "n8_D4": {
+    "n_per": 8,
+    "draw": 4,
+    "sample_seed": 1004,
+    "noise_seed": 2004,
+    "csv": "data/campaigns/camp_n8_D4.csv"
+  },
+  "n8_D5": {
+    "n_per": 8,
+    "draw": 5,
+    "sample_seed": 1005,
+    "noise_seed": 2005,
+    "csv": "data/campaigns/camp_n8_D5.csv"
+  },
+  "n8_D6": {
+    "n_per": 8,
+    "draw": 6,
+    "sample_seed": 1006,
+    "noise_seed": 2006,
+    "csv": "data/campaigns/camp_n8_D6.csv"
+  },
+  "n8_D7": {
+    "n_per": 8,
+    "draw": 7,
+    "sample_seed": 1007,
+    "noise_seed": 2007,
+    "csv": "data/campaigns/camp_n8_D7.csv"
+  },
+  "n8_D8": {
+    "n_per": 8,
+    "draw": 8,
+    "sample_seed": 1008,
+    "noise_seed": 2008,
+    "csv": "data/campaigns/camp_n8_D8.csv"
+  },
+  "n8_D9": {
+    "n_per": 8,
+    "draw": 9,
+    "sample_seed": 1009,
+    "noise_seed": 2009,
+    "csv": "data/campaigns/camp_n8_D9.csv"
+  },
+  "n8_D10": {
+    "n_per": 8,
+    "draw": 10,
+    "sample_seed": 1010,
+    "noise_seed": 2010,
+    "csv": "data/campaigns/camp_n8_D10.csv"
+  },
+  "n15_D1": {
+    "n_per": 15,
+    "draw": 1,
+    "sample_seed": 1001,
+    "noise_seed": 2001,
+    "csv": "data/campaigns/camp_n15_D1.csv"
+  },
+  "n15_D2": {
+    "n_per": 15,
+    "draw": 2,
+    "sample_seed": 1002,
+    "noise_seed": 2002,
+    "csv": "data/campaigns/camp_n15_D2.csv"
+  },
+  "n15_D3": {
+    "n_per": 15,
+    "draw": 3,
+    "sample_seed": 1003,
+    "noise_seed": 2003,
+    "csv": "data/campaigns/camp_n15_D3.csv"
+  },
+  "n15_D4": {
+    "n_per": 15,
+    "draw": 4,
+    "sample_seed": 1004,
+    "noise_seed": 2004,
+    "csv": "data/campaigns/camp_n15_D4.csv"
+  },
+  "n15_D5": {
+    "n_per": 15,
+    "draw": 5,
+    "sample_seed": 1005,
+    "noise_seed": 2005,
+    "csv": "data/campaigns/camp_n15_D5.csv"
+  },
+  "n15_D6": {
+    "n_per": 15,
+    "draw": 6,
+    "sample_seed": 1006,
+    "noise_seed": 2006,
+    "csv": "data/campaigns/camp_n15_D6.csv"
+  },
+  "n15_D7": {
+    "n_per": 15,
+    "draw": 7,
+    "sample_seed": 1007,
+    "noise_seed": 2007,
+    "csv": "data/campaigns/camp_n15_D7.csv"
+  },
+  "n15_D8": {
+    "n_per": 15,
+    "draw": 8,
+    "sample_seed": 1008,
+    "noise_seed": 2008,
+    "csv": "data/campaigns/camp_n15_D8.csv"
+  },
+  "n15_D9": {
+    "n_per": 15,
+    "draw": 9,
+    "sample_seed": 1009,
+    "noise_seed": 2009,
+    "csv": "data/campaigns/camp_n15_D9.csv"
+  },
+  "n15_D10": {
+    "n_per": 15,
+    "draw": 10,
+    "sample_seed": 1010,
+    "noise_seed": 2010,
+    "csv": "data/campaigns/camp_n15_D10.csv"
+  },
+  "n30_D1": {
+    "n_per": 30,
+    "draw": 1,
+    "sample_seed": 1001,
+    "noise_seed": 2001,
+    "csv": "data/campaigns/camp_n30_D1.csv"
+  },
+  "n30_D2": {
+    "n_per": 30,
+    "draw": 2,
+    "sample_seed": 1002,
+    "noise_seed": 2002,
+    "csv": "data/campaigns/camp_n30_D2.csv"
+  },
+  "n30_D3": {
+    "n_per": 30,
+    "draw": 3,
+    "sample_seed": 1003,
+    "noise_seed": 2003,
+    "csv": "data/campaigns/camp_n30_D3.csv"
+  },
+  "n30_D4": {
+    "n_per": 30,
+    "draw": 4,
+    "sample_seed": 1004,
+    "noise_seed": 2004,
+    "csv": "data/campaigns/camp_n30_D4.csv"
+  },
+  "n30_D5": {
+    "n_per": 30,
+    "draw": 5,
+    "sample_seed": 1005,
+    "noise_seed": 2005,
+    "csv": "data/campaigns/camp_n30_D5.csv"
+  },
+  "n30_D6": {
+    "n_per": 30,
+    "draw": 6,
+    "sample_seed": 1006,
+    "noise_seed": 2006,
+    "csv": "data/campaigns/camp_n30_D6.csv"
+  },
+  "n30_D7": {
+    "n_per": 30,
+    "draw": 7,
+    "sample_seed": 1007,
+    "noise_seed": 2007,
+    "csv": "data/campaigns/camp_n30_D7.csv"
+  },
+  "n30_D8": {
+    "n_per": 30,
+    "draw": 8,
+    "sample_seed": 1008,
+    "noise_seed": 2008,
+    "csv": "data/campaigns/camp_n30_D8.csv"
+  },
+  "n30_D9": {
+    "n_per": 30,
+    "draw": 9,
+    "sample_seed": 1009,
+    "noise_seed": 2009,
+    "csv": "data/campaigns/camp_n30_D9.csv"
+  },
+  "n30_D10": {
+    "n_per": 30,
+    "draw": 10,
+    "sample_seed": 1010,
+    "noise_seed": 2010,
+    "csv": "data/campaigns/camp_n30_D10.csv"
+  },
+  "n60_D1": {
+    "n_per": 60,
+    "draw": 1,
+    "sample_seed": 1001,
+    "noise_seed": 2001,
+    "csv": "data/campaigns/camp_n60_D1.csv"
+  },
+  "n60_D2": {
+    "n_per": 60,
+    "draw": 2,
+    "sample_seed": 1002,
+    "noise_seed": 2002,
+    "csv": "data/campaigns/camp_n60_D2.csv"
+  },
+  "n60_D3": {
+    "n_per": 60,
+    "draw": 3,
+    "sample_seed": 1003,
+    "noise_seed": 2003,
+    "csv": "data/campaigns/camp_n60_D3.csv"
+  },
+  "n60_D4": {
+    "n_per": 60,
+    "draw": 4,
+    "sample_seed": 1004,
+    "noise_seed": 2004,
+    "csv": "data/campaigns/camp_n60_D4.csv"
+  },
+  "n60_D5": {
+    "n_per": 60,
+    "draw": 5,
+    "sample_seed": 1005,
+    "noise_seed": 2005,
+    "csv": "data/campaigns/camp_n60_D5.csv"
+  },
+  "n60_D6": {
+    "n_per": 60,
+    "draw": 6,
+    "sample_seed": 1006,
+    "noise_seed": 2006,
+    "csv": "data/campaigns/camp_n60_D6.csv"
+  },
+  "n60_D7": {
+    "n_per": 60,
+    "draw": 7,
+    "sample_seed": 1007,
+    "noise_seed": 2007,
+    "csv": "data/campaigns/camp_n60_D7.csv"
+  },
+  "n60_D8": {
+    "n_per": 60,
+    "draw": 8,
+    "sample_seed": 1008,
+    "noise_seed": 2008,
+    "csv": "data/campaigns/camp_n60_D8.csv"
+  },
+  "n60_D9": {
+    "n_per": 60,
+    "draw": 9,
+    "sample_seed": 1009,
+    "noise_seed": 2009,
+    "csv": "data/campaigns/camp_n60_D9.csv"
+  },
+  "n60_D10": {
+    "n_per": 60,
+    "draw": 10,
+    "sample_seed": 1010,
+    "noise_seed": 2010,
+    "csv": "data/campaigns/camp_n60_D10.csv"
+  },
+  "n120_D1": {
+    "n_per": 120,
+    "draw": 1,
+    "sample_seed": 1001,
+    "noise_seed": 2001,
+    "csv": "data/campaigns/camp_n120_D1.csv"
+  },
+  "n120_D2": {
+    "n_per": 120,
+    "draw": 2,
+    "sample_seed": 1002,
+    "noise_seed": 2002,
+    "csv": "data/campaigns/camp_n120_D2.csv"
+  },
+  "n120_D3": {
+    "n_per": 120,
+    "draw": 3,
+    "sample_seed": 1003,
+    "noise_seed": 2003,
+    "csv": "data/campaigns/camp_n120_D3.csv"
+  },
+  "n120_D4": {
+    "n_per": 120,
+    "draw": 4,
+    "sample_seed": 1004,
+    "noise_seed": 2004,
+    "csv": "data/campaigns/camp_n120_D4.csv"
+  },
+  "n120_D5": {
+    "n_per": 120,
+    "draw": 5,
+    "sample_seed": 1005,
+    "noise_seed": 2005,
+    "csv": "data/campaigns/camp_n120_D5.csv"
+  },
+  "n120_D6": {
+    "n_per": 120,
+    "draw": 6,
+    "sample_seed": 1006,
+    "noise_seed": 2006,
+    "csv": "data/campaigns/camp_n120_D6.csv"
+  },
+  "n120_D7": {
+    "n_per": 120,
+    "draw": 7,
+    "sample_seed": 1007,
+    "noise_seed": 2007,
+    "csv": "data/campaigns/camp_n120_D7.csv"
+  },
+  "n120_D8": {
+    "n_per": 120,
+    "draw": 8,
+    "sample_seed": 1008,
+    "noise_seed": 2008,
+    "csv": "data/campaigns/camp_n120_D8.csv"
+  },
+  "n120_D9": {
+    "n_per": 120,
+    "draw": 9,
+    "sample_seed": 1009,
+    "noise_seed": 2009,
+    "csv": "data/campaigns/camp_n120_D9.csv"
+  },
+  "n120_D10": {
+    "n_per": 120,
+    "draw": 10,
+    "sample_seed": 1010,
+    "noise_seed": 2010,
+    "csv": "data/campaigns/camp_n120_D10.csv"
+  }
+}

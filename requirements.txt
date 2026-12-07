@@ -1,0 +1,10 @@
+# Packages used by the scripts. README.md, Section 2, says which script needs which.
+# Versions of the release check: Python 3.14, numpy 2.5.3, pandas 3.0.6, scipy 1.18.1,
+# scikit-learn 1.9.1, matplotlib 3.11.2, torch 2.14.1 (CPU), deepxde 1.15.1.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+deepxde

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Figures are written here on demand by the figure scripts
+figs/
+
+# Logs of training runs
+runs/**/log
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
